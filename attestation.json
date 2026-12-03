@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.orbite",
   "repo": "NDesumeur/neodex-plugin-orbite",
-  "version": "1.3.0",
-  "sha256": "24967df4a8adb88377543404db18bae2f9474aec6fce93ced4368a2286d979c2",
-  "approvedAt": "2026-11-25T17:16:44.805Z",
+  "version": "1.3.1",
+  "sha256": "e7ed91681616d3d0b611e537872d4d29d80c1b6373c64b7a9dfe48857464a90f",
+  "approvedAt": "2026-12-03T13:21:55.436Z",
   "neobase": ">=4.0.0",
-  "signature": "blo2WVfaZ1FfZ3TBH2jJzofmpE/BudF5XVx2QXjkwDGp8Fv1kM5pdIWbPihXeOmvel/bEUBxJQ1qB9hldx3fDg=="
+  "signature": "bZ50eKBqr3sbpbh6nbvSJhz/k+bWiCtno7Sb3LFMR6tVAewupN0mm7x4KNEVr1Oj5GNjkUuuTlFLHP0Vkaw3BQ=="
 }
